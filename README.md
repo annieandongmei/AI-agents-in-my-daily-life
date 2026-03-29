@@ -6,7 +6,7 @@ How I built a virtual team of 15 AI agents to automate my daily life — across 
 
 This repo contains the presentation deck from the **OpenClaw × AWS** community talk, where Annie (Senior Solutions Architect, AWS) and Melanie (ML Specialist & creator of OpenClaw on AWS AgentCore) share how they use AI agents to manage the chaos of a busy life.
 
-📄 [How-I-built-a-virtual-team-of-agents-final.pdf](./How-I-built-a-virtual-team-of-agents-final.pdf)
+📄 [How-I-built-a-virtual-team-of-agents-final.pdf](https://github.com/annieandongmei/AI-agents-in-my-daily-life/blob/main/How%20I%20built%20a%20virtual%20team%20of%20agents-final.pdf)
 
 ## What's Covered
 
